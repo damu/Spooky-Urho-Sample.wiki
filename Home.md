@@ -50,6 +50,8 @@ The "map files" could be Lua scripts which generate different worlds and use dif
 
 The enemies should be attracted by uncommon sounds, like steps or things being pushed over (by the player or other ghosts as falling stuff has normally no friend-or-foe-tag as most games act like). Stuff lying around can be collected to have things to throw to distract enemies and lure them to certain places. It could be possible to lock doors or block passages to hinder enemy movement for a while (those ghosts can't go trough walls).
 
+The navigation mesh could be automatically created at startup by querying the map with physical raytraces (may be expensive) or by pre-defining meshes for each room and connect them depending on room placement. The first would also allow more dynamic content like procedural generated terrain which could be needed in other games.
+
 ## Feature Idea Overview
 
 * roaming/patrolling enemies that search for intruders and attack
