@@ -40,11 +40,11 @@ Examples:
 * space station like in Alien Isolation
 * big underground facility, like a bunker or science lab
 
-Ideas for Ghosts:
-1. White medium fast ones that always move and cast white light.
-2. Faster white glowing ones like the Boos in Mario http://www.mariowiki.com/boo They could stop moving, cover their eyes like in Mario and stop glowing and otherwise follow and attack the player. 1 and 2 are practically two variants of the same ghost. They could also turn around and act if they had not seen the player when he looks at them.
-3. Black ones with Anti Light (light in Urho can be set to a negative color which "casts shadow"). Could have claws and look a bit like Haunter http://pokemondb.net/pokedex/haunter. Hard to see in dark places (could hide in those) and medium or maybe high speed. Could scream for help from other ghosts.
-4. A fast and colorful one with headphones and music. Yeah, less scary but dangerous because of high speed and always moving compared to #2. Could also switch the music when seeing the player and call for help from other ghosts with that. Could have a colored and blinking light (disco ghost).
+Ideas for Ghosts:  
+1. White medium fast ones that always move and cast white light.  
+2. Faster white glowing ones like the Boos in Mario http://www.mariowiki.com/boo They could stop moving, cover their eyes like in Mario and stop glowing and otherwise follow and attack the player. 1 and 2 are practically two variants of the same ghost. They could also turn around and act if they had not seen the player when he looks at them.  
+3. Black ones with Anti Light (light in Urho can be set to a negative color which "casts shadow"). Could have claws and look a bit like Haunter http://pokemondb.net/pokedex/haunter. Hard to see in dark places (could hide in those) and medium or maybe high speed. Could scream for help from other ghosts.  
+4. A fast and colorful one with headphones and music. Yeah, less scary but dangerous because of high speed and always moving compared to #2. Could also switch the music when seeing the player and call for help from other ghosts with that. Could have a colored and blinking light (disco ghost).  
 5. Small black ones, maybe with anti light. Can easily hide everywhere and appear surprisingly and maybe in groups. Relatively low speed. Inspired by the Black Boes from Zelda: http://www.zeldadungeon.net/wiki/images/6/68/Legend_of_Zelda%2C_The_-_Majora%27s_Mask_%28U%29_snap0000.jpg http://zelda.wikia.com/wiki/Boe http://zeldawiki.org/Boe http://www.zeldadungeon.net/wiki/Black_Boe
 
 The enemies should be attracted by uncommon sounds, like steps or things being pushed over (by the player or other ghosts as falling stuff has normally no friend-or-foe-tag as most games act like). Stuff lying around can be collected to have things to throw to distract enemies and lure them to certain places. It could be possible to lock doors or block passages to hinder enemy movement for a while (those ghosts can't go trough walls).
