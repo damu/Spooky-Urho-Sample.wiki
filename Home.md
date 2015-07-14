@@ -32,15 +32,16 @@ Spooky's House of Jump Scares is a bit similar. The player travels through rando
 
 My idea is to do something similar: make several room models and make a random world by combining them differently. Also scatter randomly loot and monsters in there.
 
-The "map files" could be Lua scripts which generate different worlds and use different kinds of rooms, monsters and items. The maps are practically different world generators. The could be some parameters like world size, loot amount and enemy difficulty.
-Examples:
+The "map files" could be Lua scripts which generate different worlds and use different kinds of rooms, monsters and items. The maps are practically different world generators. The could be some parameters like world size, loot amount and enemy difficulty. The map models could have special named bones to mark "connection points" where another room or ending piece can dock.
+
+### Generator/World Examples
 * graveyard or castle with various ghosts
 * cave system, like a giant ant nest / anthill with giant ants
 * mansion, like in Amnesia
 * space station like in Alien Isolation
 * big underground facility, like a bunker or science lab
 
-Ideas for Ghosts:  
+### Ideas for Ghosts
 1. White medium fast ones that always move and cast white light.  
 2. Faster white glowing ones like the Boos in Mario http://www.mariowiki.com/boo They could stop moving, cover their eyes like in Mario and stop glowing and otherwise follow and attack the player. 1 and 2 are practically two variants of the same ghost. They could also turn around and act if they had not seen the player when he looks at them.  
 3. Black ones with Anti Light (light in Urho can be set to a negative color which "casts shadow"). Could have claws and look a bit like Haunter http://pokemondb.net/pokedex/haunter. Hard to see in dark places (could hide in those) and medium or maybe high speed. Could scream for help from other ghosts.  
@@ -48,3 +49,12 @@ Ideas for Ghosts:
 5. Small black ones, maybe with anti light. Can easily hide everywhere and appear surprisingly and maybe in groups. Relatively low speed. Inspired by the Black Boes from Zelda: http://www.zeldadungeon.net/wiki/images/6/68/Legend_of_Zelda%2C_The_-_Majora%27s_Mask_%28U%29_snap0000.jpg http://zelda.wikia.com/wiki/Boe http://zeldawiki.org/Boe http://www.zeldadungeon.net/wiki/Black_Boe
 
 The enemies should be attracted by uncommon sounds, like steps or things being pushed over (by the player or other ghosts as falling stuff has normally no friend-or-foe-tag as most games act like). Stuff lying around can be collected to have things to throw to distract enemies and lure them to certain places. It could be possible to lock doors or block passages to hinder enemy movement for a while (those ghosts can't go trough walls).
+
+## Feature Idea Overview
+
+* roaming/patrolling enemies that search for intruders and attack
+* randomly generated world via Lua scripts (world generators) with random placed loot and enemies. There should be map seeds to be able to replay maps. There could also be a campaign system with a given order of maps with given map settings like increasing map size and difficulty.
+* inventory system with stuff like a light source that consumes lamp oil / batteries. Stuff like stones, sticks or bottles that can be collected to be used as enemy distraction by throwing.
+* maybe a health system so that the player doesn't die with the first hit. Maybe bandages to fix wounds / regain health.
+* maybe a map that fills up as the player travels through the level
+* maybe riddles/puzzles/mini-games like keys, switches or electric power to open doors to progress, or manipulating machines to do some stuff. 
