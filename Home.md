@@ -3,7 +3,7 @@ Spooky wiki?? No the wiki of the Spooky Urho Sample (SUS)!
 
 ---
 
-From urho3d.wikia.com/wiki/Ideas_for_samples_and_their_features:
+From http://urho3d.wikia.com/wiki/Ideas_for_samples_and_their_features:
 
 ## "Horror"
 
