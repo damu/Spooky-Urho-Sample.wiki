@@ -1,4 +1,4 @@
-Welcome to the Spooky Urho Sample wiki!
+Welcome to the Spooky Urho Sample wiki!  
 Spooky wiki?? No the wiki of the Spooky Urho Sample (SUS)!
 
 ---
@@ -56,7 +56,22 @@ The navigation mesh could be automatically created at startup by querying the ma
 
 * roaming/patrolling enemies that search for intruders and attack
 * randomly generated world via Lua scripts (world generators) with random placed loot and enemies. There should be map seeds to be able to replay maps. There could also be a campaign system with a given order of maps with given map settings like increasing map size and difficulty.
+* enemies that can be scripted or configured using Lua or XML
 * inventory system with stuff like a light source that consumes lamp oil / batteries. Stuff like stones, sticks or bottles that can be collected to be used as enemy distraction by throwing.
 * maybe a health system so that the player doesn't die with the first hit. Maybe bandages to fix wounds / regain health.
 * maybe a map that fills up as the player travels through the level
 * maybe riddles/puzzles/mini-games like keys, switches or electric power to open doors to progress, or manipulating machines to do some stuff. 
+
+## Possible Starting Points
+
+* Creating or finding and adapting models for the player and some enemies
+* Creating "rooms" or map parts that can be docked, with materials
+* Making a game basis (can be based on USP) with a main menu with a map select list (later with settings) where the real game can be started. At first the loaded USP map can be randomly scattered with loot and or enemies to develop and test the inventory, fighting and (maybe) health system. The navigation mesh can be omitted at first so that the enemies just attack in a straight line.
+* Change the player character to first person only (maybe), reduce jump height and remove other plattformer stuff like wall jumps and speed gathering.
+
+Later:
+* Exchange the XML USP maps with scripted map generators.
+* Add some kind of light source (some areas or maps can be completely dark, others may be brighter) with "ammunition" (oil/batteries). The type could be picked by the map generator to fit the setting (hat lamp like a miner, torches, flashlight with batteries, camera with a flash, oil lamp).
+* ???
+
+> Sound like a plan.
