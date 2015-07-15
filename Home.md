@@ -32,7 +32,8 @@ Spooky's House of Jump Scares is a bit similar. The player travels through rando
 
 My idea is to do something similar: make several room models and make a random world by combining them differently. Also scatter randomly loot and monsters in there.
 
-The "map files" could be Lua scripts which generate different worlds and use different kinds of rooms, monsters and items. The maps are practically different world generators. The could be some parameters like world size, loot amount and enemy difficulty. The map models could have special named bones to mark "connection points" where another room or ending piece can dock.
+The "map files" could be Lua scripts which generate different worlds and use different kinds of rooms, monsters and items. The maps are practically different world generators. The could be some parameters like world size, loot amount and enemy difficulty. The map models could have special named bones to mark "connection points" where another room or ending piece can dock.  
+The Lua scripts could work similar as the game states in USP. They could register to events like the update event to do custom stuff like check some triggers or whatever. Or register to key events for custom controls like special light modes or actions like calling enemies to lure them (though that could also be a basic game feature).
 
 ### Generator/World Examples
 * graveyard or castle with various ghosts
