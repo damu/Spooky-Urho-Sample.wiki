@@ -70,6 +70,7 @@ The navigation mesh could be automatically created at startup by querying the ma
 * Creating "rooms" or map parts that can be docked, with materials
 * Making a game basis (can be based on USP) with a main menu with a map select list (later with settings) where the real game can be started. At first the loaded USP map can be randomly scattered with loot and or enemies to develop and test the inventory, fighting and (maybe) health system. The navigation mesh can be omitted at first so that the enemies just attack in a straight line.
 * Change the player character to first person only (maybe), reduce jump height and remove other plattformer stuff like wall jumps and speed gathering.
+* Find a better GUI system
 
 Later:
 * Exchange the USP XML maps with scripted map generators.
