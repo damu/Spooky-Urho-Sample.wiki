@@ -1,6 +1,8 @@
 Welcome to the Spooky Urho Sample wiki!  
 Spooky wiki?? No the wiki of the Spooky Urho Sample (SUS)!
 
+[[Models]]
+
 ---
 
 From http://urho3d.wikia.com/wiki/Ideas_for_samples_and_their_features:
