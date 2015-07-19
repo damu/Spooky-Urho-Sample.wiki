@@ -11,3 +11,5 @@ This mine is a bit different. It's less grey, the stone is a bit red and not jus
 I'm surprised that some areas of the mines have a lot of wooden bars and some not at all. Maybe it depends on the hardness of the stone, if it can hold itself or is prone to cave-in. Oh, the wooden bars seem to be mainly near the entrance. I guess because the stone near the surface is much more loose (dirt, gravel) and hard enough when being deeper.  
 It's also interesting that the floor is so flat and that the walls have to visible marks from pickaxes or other tools, they are just rough. Only the straightness makes the cave look like an artificial mineshaft.
 
+Most parts of the mine are quite narrow and just one one direction, I expected more wider areas, rooms and intersections. When imagining this with roaming, hostile creatures, the narrow corridors make it quite impossible to escape when the creatures are faster as the player. Underground creates are often blind, so it may be possible to get to intersections or other wider areas and hide somewhere and sneak around to avoid the searching creature.  
+How do the blind creatures avoid running into the walls?
