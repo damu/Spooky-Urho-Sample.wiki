@@ -1,7 +1,7 @@
 Welcome to the Spooky Urho Sample wiki!  
 Spooky wiki?? No the wiki of the Spooky Urho Sample (SUS)!
 
-[[Models]]
+[[Models]]  
 [[Places]]
 
 ---
