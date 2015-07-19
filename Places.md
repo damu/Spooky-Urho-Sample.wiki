@@ -13,3 +13,7 @@ It's also interesting that the floor is so flat and that the walls have to visib
 
 Most parts of the mine are quite narrow and just one one direction, I expected more wider areas, rooms and intersections. When imagining this with roaming, hostile creatures, the narrow corridors make it quite impossible to escape when the creatures are faster as the player. Underground creates are often blind, so it may be possible to get to intersections or other wider areas and hide somewhere and sneak around to avoid the searching creature.  
 How do the blind creatures avoid running into the walls?
+
+Ah: https://en.wikipedia.org/wiki/Talpidae (moles and similar)  
+Most of those animals are not completely blind but have a bad eyesight. They eat insects, worms and other smaller animals. They roam their dungeons for "intruding" worms and also go outside during night to hunt.  
+I guess having these "night eyes" like cats that allows some animals to see better with low light would not really help in mineshafts/caves as those are pitch black. I guess moles navigate their dungeons by remembering the layout. The hostile creatures could also be living in the mineshafts and knowing its layout so they would not require to really see in their. But they would see if someone comes in with a light and also hear him.
