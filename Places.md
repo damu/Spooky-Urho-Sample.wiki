@@ -8,5 +8,6 @@ I'm surprised that everything in there is so grey and dusty. They wooden pillars
 https://www.youtube.com/watch?v=e68ChJSlpVs  
 This mine is a bit different. It's less grey, the stone is a bit red and not just grey as in the video above. The wood is also less dusty and looks a bit like wood with its slight brown color.
 
-I'm surprised that some areas of the mines have a lot of wooden bars and some not at all. Maybe it depends on the hardness of the stone, if it can hold itself or is prone to cave-in.
+I'm surprised that some areas of the mines have a lot of wooden bars and some not at all. Maybe it depends on the hardness of the stone, if it can hold itself or is prone to cave-in. Oh, the wooden bars seem to be mainly near the entrance. I guess because the stone near the surface is much more loose (dirt, gravel) and hard enough when being deeper.  
+It's also interesting that the floor is so flat and that the walls have to visible marks from pickaxes or other tools, they are just rough. Only the straightness makes the cave look like an artificial mineshaft.
 
