@@ -2,6 +2,8 @@ Places that could be in the game.
 
 ### Mineshaft
 
+https://www.youtube.com/watch?v=fchOQuRAdwU
+
 https://www.youtube.com/watch?v=X3gou23vhng  
 I'm surprised that everything in there is so grey and dusty. They wooden pillars have the same color as the stone.
 
